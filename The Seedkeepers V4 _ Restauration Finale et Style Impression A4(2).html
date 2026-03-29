@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light" style=""><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stories from Seed Keepers Around the World</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&amp;family=Lato:wght@300;400&amp;display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --cream: #f5f2ec;
+        --white: #ffffff;
+        --dark: #1c1610;
+        --sage: #6b8a57;
+        --sage-light: #c8d8b4;
+        --divider: #e5ddd0;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        color: var(--dark);
+        line-height: 1.6;
+        background-color: var(--cream);
+        border-top: 4px solid var(--sage);
+        max-width: none;
+        box-sizing: border-box;
+      }
+
+      /* Language Switcher */
+      .lang-switch {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        z-index: 9999;
+        background: rgba(255, 255, 255, 0.9);
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-family: 'Lato', sans-serif;
+        font-size: 0.75rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .lang-btn {
+        color: #999;
+        transition: color 0.3s ease;
+      }
+
+      .lang-btn.active {
+        color: var(--sage);
+        font-weight: 600;
+      }
+
+      .lang-divider {
+        color: #ddd;
+        font-weight: 300;
+      }
+
+      /* Layout — full-width page sections with centered content */
+      .page-section {
+        min-height: 100vh;
+        padding: 80px 60px;
+        box-sizing: border-box;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+      }
+
+      .page-section > * {
+        max-width: 860px;
+        width: 100%;
+      }
+
+      .page-section > p,
+      .page-section > .pull-quote {
+        max-width: 620px;
+      }
+
+      .bg-white {
+        background-color: var(--white);
+      }
+      .bg-cream {
+        background-color: var(--cream);
+      }
+      .bg-dark {
+        background-color: var(--dark);
+        color: var(--cream);
+      }
+
+      /* Typography */
+      h1,
+      h2,
+      h3,
+      h4,
+      h5 {
+        font-weight: normal;
+        margin: 0;
+      }
+
+      p {
+        font-size: 1.25rem;
+        max-width: 600px;
+        margin-bottom: 1.5rem;
+      }
+
+      .cover-title {
+        font-size: 3.5rem;
+        font-style: italic;
+        text-align: center;
+        line-height: 1.1;
+        margin-bottom: 2rem;
+        letter-spacing: -0.01em;
+      }
+
+      .author-line {
+        font-family: 'Lato', Arial, sans-serif;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        color: var(--sage);
+        margin-bottom: 4rem;
+        text-align: center;
+        width: 100%;
+      }
+
+      .chapter-num {
+        font-size: 130px;
+        color: var(--sage-light);
+        line-height: 1;
+        margin-bottom: -20px;
+        font-weight: 300;
+        text-align: center;
+        width: 100%;
+      }
+
+      .chapter-title {
+        font-size: 3rem;
+        font-style: italic;
+        line-height: 1;
+        margin-bottom: 2rem;
+        text-align: center;
+        width: 100%;
+      }
+
+      .pull-quote {
+        font-size: 2rem;
+        font-style: italic;
+        line-height: 1.4;
+        text-align: center;
+        max-width: 700px;
+        margin: 3rem auto;
+      }
+
+      .interstitial-question {
+        font-size: 2.8rem;
+        font-style: italic;
+        line-height: 1.2;
+        text-align: center;
+        max-width: 700px;
+        margin: 3rem auto;
+        color: var(--sage);
+      }
+
+      .label {
+        font-family: 'Lato', Arial, sans-serif;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: var(--sage);
+        display: block;
+        margin-bottom: 1.5rem;
+        text-align: center;
+        width: 100%;
+      }
+
+      .drop-cap {
+        float: left;
+        font-size: 4.5rem;
+        line-height: 0.8;
+        padding-right: 12px;
+        padding-top: 4px;
+        color: var(--sage);
+      }
+
+      /* Testimony Blocks */
+      .testimony-block {
+        margin: 4rem 0;
+      }
+
+      .attribution {
+        font-family: 'Lato', Arial, sans-serif;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        color: var(--sage);
+        margin-top: 1rem;
+        display: block;
+      }
+
+      .attribution span {
+        display: block;
+        font-size: 0.7rem;
+        opacity: 0.8;
+        margin-top: 0.2rem;
+      }
+
+      /* Images & Photo Spreads */
+      .photo-spread {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+        width: 100%;
+        max-width: 1000px;
+        margin: 4rem auto;
+      }
+
+      .photo-col {
+        position: relative;
+      }
+
+      .text-col {
+        padding: 20px;
+      }
+
+      .photo-frame {
+        position: relative;
+        z-index: 2;
+        box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.1);
+      }
+
+      .photo-frame img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .accent-box {
+        position: absolute;
+        width: 180px;
+        height: 240px;
+        background-color: var(--sage-light);
+        opacity: 0.4;
+        z-index: 1;
+        /* subtle texture simulation with CSS */
+        background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.4'/%3E%3C/svg%3E");
+      }
+
+      .accent-top-right {
+        top: -30px;
+        right: -30px;
+      }
+      .accent-bottom-left {
+        bottom: -30px;
+        left: -30px;
+      }
+
+      /* Specific Components */
+      .toc-list {
+        list-style: none;
+        padding: 0;
+        margin: 3rem auto;
+        max-width: 400px;
+        text-align: left;
+      }
+
+      .toc-item {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 1.2rem;
+        font-family: 'Lato', sans-serif;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 0.1em;
+        border-bottom: 1px solid var(--divider);
+        padding-bottom: 0.5rem;
+      }
+
+      .toc-num {
+        color: var(--sage);
+        font-weight: bold;
+      }
+
+      .contents-list {
+        list-style: none;
+        padding: 0;
+        margin: 2rem 0;
+        text-align: center;
+      }
+
+      .contents-item {
+        margin-bottom: 0.8rem;
+        font-family: 'Cormorant Garamond', serif;
+        font-style: italic;
+        font-size: 1.3rem;
+      }
+
+      .food-power-text {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 8rem;
+        line-height: 0.9;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 2rem;
+        color: var(--cream);
+      }
+
+      .magic-wand-container {
+        position: relative;
+        height: 60vh;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 4rem 0;
+      }
+
+      .magic-text-large {
+        font-size: 6rem;
+        font-family: 'Cormorant Garamond', serif;
+        position: absolute;
+        z-index: 3;
+        line-height: 1;
+      }
+
+      .magic-left {
+        left: 5%;
+        top: 20%;
+      }
+
+      .magic-right {
+        right: 5%;
+        bottom: 20%;
+      }
+
+      .magic-center-box {
+        width: 300px;
+        height: 400px;
+        background-color: var(--sage-light);
+        position: relative;
+        z-index: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* texture */
+        background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.3'/%3E%3C/svg%3E");
+      }
+
+      .page-num {
+        position: absolute;
+        bottom: 30px;
+        font-family: 'Lato', sans-serif;
+        font-size: 0.7rem;
+        color: var(--sage);
+        opacity: 0.7;
+      }
+
+      /* Utility */
+      .svg-icon {
+        display: block;
+        margin: 2rem auto;
+      }
+
+      .divider-line {
+        width: 60px;
+        height: 1px;
+        background-color: var(--sage);
+        margin: 3rem auto;
+      }
+
+      /* Helper for hidden elements */
+      [hidden] {
+        display: none !important;
+      }
+
+      @media (max-width: 768px) {
+        .photo-spread {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+        .cover-title {
+          font-size: 2.5rem;
+        }
+        .chapter-num {
+          font-size: 80px;
+        }
+        .chapter-title {
+          font-size: 2.2rem;
+        }
+        .food-power-text {
+          font-size: 4rem;
+        }
+        .magic-text-large {
+          font-size: 3rem;
+          position: static;
+          text-align: center;
+          margin: 1rem 0;
+        }
+        .magic-wand-container {
+          flex-direction: column;
+          height: auto;
+        }
+      }
+
+      /* =====================
+         LANDING PAGE
+         ===================== */
+      .landing-page {
+        min-height: 100vh;
+        background-color: var(--cream);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+        padding: 60px 40px;
+        box-sizing: border-box;
+      }
+
+      .landing-bg-svg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+      }
+
+      .landing-inner {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        max-width: 860px;
+        width: 100%;
+      }
+
+      .landing-label {
+        font-family: 'Lato', Arial, sans-serif;
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        letter-spacing: 0.28em;
+        color: var(--sage);
+        margin: 0 0 2.5rem 0;
+        opacity: 0.85;
+      }
+
+      /* Books row */
+      .books-row {
+        display: flex;
+        gap: 60px;
+        justify-content: center;
+        align-items: flex-end;
+        margin-bottom: 2.5rem;
+        flex-wrap: wrap;
+      }
+
+      .book-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+      }
+
+      /* 3D book mockup */
+      .book-3d {
+        position: relative;
+        width: 180px;
+        height: 250px;
+        transform-style: preserve-3d;
+        transform: perspective(1200px) rotateY(-18deg) rotateX(3deg);
+        filter: drop-shadow(0 30px 40px rgba(28, 22, 16, 0.18));
+        transition:
+          transform 0.4s ease,
+          filter 0.4s ease;
+      }
+
+      .book-3d:hover {
+        transform: perspective(1200px) rotateY(-8deg) rotateX(1deg) translateY(-6px);
+        filter: drop-shadow(0 40px 50px rgba(28, 22, 16, 0.22));
+      }
+
+      .book-front {
+        position: absolute;
+        inset: 0;
+        background: var(--cream);
+        border-radius: 2px 4px 4px 2px;
+        overflow: hidden;
+      }
+
+      .book-front img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .book-spine {
+        position: absolute;
+        left: -22px;
+        top: 0;
+        width: 22px;
+        height: 100%;
+        background: linear-gradient(to right, #5a7347, #7a9a60, #6b8a57);
+        border-radius: 2px 0 0 2px;
+        transform: rotateY(-90deg);
+        transform-origin: right center;
+      }
+
+      .book-shadow {
+        position: absolute;
+        bottom: -18px;
+        left: -10px;
+        right: -10px;
+        height: 20px;
+        background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.22) 0%, transparent 70%);
+        filter: blur(6px);
+      }
+
+      .book-lang-tag {
+        font-family: 'Lato', Arial, sans-serif;
+        font-size: 0.68rem;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--sage);
+        margin: 0;
+        opacity: 0.8;
+      }
+
+      .book-card-title {
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        font-size: 0.95rem;
+        font-style: italic;
+        color: var(--dark);
+        margin: 0;
+        line-height: 1.5;
+        opacity: 0.75;
+        max-width: 180px;
+      }
+
+      /* Landing footer */
+      .landing-editors {
+        font-family: 'Lato', Arial, sans-serif;
+        font-size: 0.78rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--dark);
+        opacity: 0.45;
+        margin: 0 0 0.6rem 0;
+      }
+
+      .landing-available {
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        font-size: 1.05rem;
+        font-style: italic;
+        color: var(--sage);
+        margin: 0 0 2.8rem 0;
+        opacity: 0.9;
+      }
+
+      .landing-cta {
+        display: inline-block;
+        font-family: 'Lato', Arial, sans-serif;
+        font-size: 0.75rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--white);
+        background-color: var(--sage);
+        padding: 14px 36px;
+        border-radius: 2px;
+        text-decoration: none;
+        transition:
+          background-color 0.25s ease,
+          transform 0.2s ease;
+      }
+
+      .landing-cta:hover {
+        background-color: #5a7347;
+        transform: translateY(-2px);
+      }
+
+      @media (max-width: 600px) {
+        .books-row {
+          gap: 32px;
+        }
+        .book-3d {
+          width: 140px;
+          height: 196px;
+        }
+        .book-spine {
+          left: -17px;
+          width: 17px;
+        }
+      }
+
+      /* Hide landing on print */
+      @media print {
+        .landing-page {
+          display: none;
+        }
+      }
+
+      /* Print Styles for A4 with 2cm margins */
+      @media print {
+        @page {
+          size: A4;
+          margin: 2cm;
+        }
+
+        body {
+          border-top: none;
+          background-color: white;
+        }
+
+        /* Hide language switcher on print */
+        .lang-switch {
+          display: none !important;
+        }
+
+        .page-section {
+          padding: 40px 20px;
+          page-break-inside: avoid;
+          min-height: auto;
+        }
+
+        .page-section.bg-cream,
+        .page-section.bg-white,
+        .page-section.bg-dark {
+          background-color: white;
+          color: #1c1610;
+        }
+
+        .food-power-text {
+          color: #1c1610 !important;
+        }
+
+        img {
+          max-width: 100%;
+          page-break-inside: avoid;
+        }
+
+        .page-num {
+          display: block;
+        }
+      }
+    </style>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Open%20Sans:wght@400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Google%20Sans:wght@400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400&amp;display=swap" rel="stylesheet"></head>
+  <body style="">
+    <!-- Language Switcher -->
+    <div class="lang-switch" onclick="toggleLanguage()">
+      <span class="lang-btn active" id="btn-en">EN</span>
+      <span class="lang-divider">|</span>
+      <span class="lang-btn" id="btn-fr">FR</span>
+    </div>
+
+    <!-- LANDING PAGE -->
+    <div id="landing" class="landing-page">
+      <!-- Subtle botanical SVG background -->
+      <svg class="landing-bg-svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+        <path d="M400,580 Q380,480 350,380 Q330,310 360,220 Q390,150 370,80" stroke="#6b8a57" stroke-width="1" fill="none" opacity="0.12"></path>
+        <path d="M400,580 Q420,470 440,360 Q460,270 430,180" stroke="#6b8a57" stroke-width="0.8" fill="none" opacity="0.1"></path>
+        <circle cx="370" cy="80" r="4" fill="#6b8a57" opacity="0.15"></circle>
+        <circle cx="355" cy="95" r="3" fill="#6b8a57" opacity="0.12"></circle>
+        <circle cx="385" cy="70" r="3" fill="#6b8a57" opacity="0.1"></circle>
+        <circle cx="395" cy="88" r="2" fill="#6b8a57" opacity="0.08"></circle>
+        <circle cx="430" cy="178" r="3" fill="#6b8a57" opacity="0.1"></circle>
+      </svg>
+
+      <div class="landing-inner">
+        <!-- Header label -->
+        <p class="landing-label">
+          <span class="lang-en">Excerpt from the book</span>
+          <span class="lang-fr" hidden="">Extrait du livre</span>
+        </p>
+
+        <!-- Book covers -->
+        <div class="books-row">
+          <!-- EN Book -->
+          <div class="book-card">
+            <div class="book-3d">
+              <div class="book-spine"></div>
+              <div class="book-front">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAA" alt="Stories from Seed Keepers Around the World — English cover" data-height-listener-added="true">
+              </div>
+              <div class="book-shadow"></div>
+            </div>
+            <p class="book-lang-tag">EN</p>
+            <p class="book-card-title">Stories from Seed Keepers<br>Around the World</p>
+          </div>
+
+          <!-- FR Book -->
+          <div class="book-card">
+            <div class="book-3d">
+              <div class="book-spine"></div>
+              <div class="book-front">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAA" alt="Récits de gardiens de semences du monde entier — Couverture française" data-height-listener-added="true">
+              </div>
+              <div class="book-shadow"></div>
+            </div>
+            <p class="book-lang-tag">FR</p>
+            <p class="book-card-title">Récits de gardiens de semences<br>du monde entier</p>
+          </div>
+        </div>
+
+        <!-- Publisher / editors -->
+        <p class="landing-editors">
+          <span class="lang-en">by Going to Seed &amp; Vergers du Monde</span>
+          <span class="lang-fr" hidden="">par Going to Seed &amp; Vergers du Monde</span>
+        </p>
+
+        <!-- Available line -->
+        <p class="landing-available">
+          <span class="lang-en">Available in bookstores</span>
+          <span class="lang-fr" hidden="">Disponible en librairie</span>
+        </p>
+
+        <!-- CTA -->
+        <a class="landing-cta" href="#book-start">
+          <span class="lang-en">Read the excerpt &nbsp;↓</span>
+          <span class="lang-fr" hidden="">Lire l'extrait &nbsp;↓</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- COVER PAGE -->
+    <div id="book-start" class="page-section bg-cream">
+      <h1 class="cover-title">
+        <span class="lang-en">STORIES FROM<br>SEED KEEPERS<br>AROUND THE WORLD</span>
+        <span class="lang-fr" hidden="">RÉCITS DE<br>GARDIENS DE SEMENCES<br>DU MONDE ENTIER</span>
+      </h1>
+      <div style="
+          font-family: 'Lato', Arial, sans-serif;
+          font-size: 0.75rem;
+          text-transform: uppercase;
+          letter-spacing: 0.2em;
+          color: var(--sage);
+          opacity: 0.75;
+          text-align: center;
+          margin-bottom: 0.6rem;
+          width: 100%;
+        ">
+        <span class="lang-en">Excerpt from the book</span>
+        <span class="lang-fr" hidden="">Extrait du livre</span>
+      </div>
+      <div style="
+          font-family: 'Cormorant Garamond', Georgia, serif;
+          font-size: 1.05rem;
+          font-style: italic;
+          text-align: center;
+          color: var(--dark);
+          opacity: 0.7;
+          margin-bottom: 2.5rem;
+          width: 100%;
+          letter-spacing: 0.03em;
+        ">
+        <span class="lang-en">The Seed Keepers — Stories from Seed Keepers Around the World</span>
+        <span class="lang-fr" hidden="">The Seed Keepers — Récits de gardiens de semences du monde entier</span>
+      </div>
+      <div class="author-line">
+        <span class="lang-en">by Going to Seed and Vergers du Monde</span>
+        <span class="lang-fr" hidden="">par Going to Seed et Vergers du Monde</span>
+      </div>
+
+      <svg class="svg-icon" viewBox="0 0 100 200" style="width: 120px; height: 240px; opacity: 0.8">
+        <path d="M50,190 Q50,100 80,50 M50,190 Q50,120 20,80 M50,190 L50,40" stroke="#6b8a57" stroke-width="1.5" fill="none"></path>
+        <circle cx="80" cy="50" r="3" fill="#6b8a57"></circle>
+        <circle cx="20" cy="80" r="3" fill="#6b8a57"></circle>
+        <circle cx="50" cy="40" r="3" fill="#6b8a57"></circle>
+        <!-- Seeds falling -->
+        <circle cx="65" cy="120" r="2" fill="#6b8a57" opacity="0.6"></circle>
+        <circle cx="75" cy="140" r="2" fill="#6b8a57" opacity="0.4"></circle>
+        <circle cx="85" cy="160" r="2" fill="#6b8a57" opacity="0.2"></circle>
+      </svg>
+    </div>
+
+    <!-- DEDICATION -->
+    <div class="page-section bg-white">
+      <p style="text-align: center; font-style: italic; font-size: 1.4rem">
+        <span class="lang-en">"Thanks to all those who contributed to this work. May their voices, like the seeds they plant, find an echo
+          across the world in these times of crisis."</span>
+        <span class="lang-fr" hidden="">"Merci à tou·te·s ceux et celles qui ont contribué à ce travail. Puissent leurs voix, comme les graines
+          qu'ils plantent, trouver un écho à travers le monde en ces temps de crise."</span>
+      </p>
+      <div class="page-num">3</div>
+    </div>
+
+    <!-- PREFACE -->
+    <div class="page-section bg-cream">
+      <p>
+        <span class="drop-cap">I</span>
+        <span class="lang-en">n every story we gathered, there was something quietly universal. Strength, courage, the will to fight for
+          those who will come after us. Doubt and despair, too, the obstacles that mark every path.</span>
+        <span class="lang-fr" hidden="">l y avait, dans chaque récit que nous avons recueilli, quelque chose de silencieusement universel. La force,
+          le courage, la volonté de se battre pour ceux qui viendront après nous. Le doute et le désespoir aussi, les
+          obstacles qui jalonnent chaque chemin.</span>
+      </p>
+      <p>
+        <span class="lang-en">And yet, like a small seed, fragile but alive, there was always hope.</span>
+        <span class="lang-fr" hidden="">Et pourtant, comme une petite graine, fragile mais vivante, il y avait toujours de l'espoir.</span>
+      </p>
+      <p>
+        <span class="lang-en">Through a conversation with the Local Seed Coalition, I heard a member say that we, those who keep striving
+          for a better future, are far more numerous than those who resist change or seek to undo what connects us:
+          nature and one another.</span>
+        <span class="lang-fr" hidden="">Au cours d'une conversation avec la Local Seed Coalition, j'ai entendu un membre dire que nous, ceux qui
+          continuons à œuvrer pour un avenir meilleur, sommes bien plus nombreux que ceux qui résistent au changement ou
+          cherchent à défaire ce qui nous relie : la nature et les uns aux autres.</span>
+      </p>
+      <p>
+        <span class="lang-en">We are not heroes. We are not perfect. We make mistakes every day. But we are united by a shared fear of a
+          world slowly unraveling, and by a shared desire to care for what still grows within it.</span>
+        <span class="lang-fr" hidden="">Nous ne sommes pas des héros. Nous ne sommes pas parfaits. Nous faisons des erreurs chaque jour. Mais nous
+          sommes unis par une peur commune d'un monde qui se délite lentement, et par un désir partagé de prendre soin
+          de ce qui pousse encore en lui.</span>
+      </p>
+      <div class="page-num">4</div>
+    </div>
+
+    <!-- CONTENTS -->
+    <div class="page-section bg-white">
+      <span class="label">
+        <span class="lang-en">CONTENTS</span>
+        <span class="lang-fr" hidden="">SOMMAIRE</span>
+      </span>
+      <ul class="toc-list">
+        <li class="toc-item">
+          <span>
+            <span class="lang-en">Human Connection</span>
+            <span class="lang-fr" hidden="">Connexion Humaine</span>
+          </span>
+          <span class="toc-num">01</span>
+        </li>
+        <li class="toc-item">
+          <span>
+            <span class="lang-en">Sharing Seeds</span>
+            <span class="lang-fr" hidden="">Partage de Semences</span>
+          </span>
+          <span class="toc-num">02</span>
+        </li>
+        <li class="toc-item">
+          <span>
+            <span class="lang-en">Accepting Failure</span>
+            <span class="lang-fr" hidden="">Accepter l'Échec</span>
+          </span>
+          <span class="toc-num">03</span>
+        </li>
+        <li class="toc-item">
+          <span>
+            <span class="lang-en">Empowering Others</span>
+            <span class="lang-fr" hidden="">Autonomiser les Autres</span>
+          </span>
+          <span class="toc-num">04</span>
+        </li>
+        <li class="toc-item">
+          <span>
+            <span class="lang-en">Passing on Knowledge</span>
+            <span class="lang-fr" hidden="">Transmettre le Savoir</span>
+          </span>
+          <span class="toc-num">05</span>
+        </li>
+        <li class="toc-item">
+          <span>
+            <span class="lang-en">Sustaining Communities</span>
+            <span class="lang-fr" hidden="">Soutenir les Communautés</span>
+          </span>
+          <span class="toc-num">06</span>
+        </li>
+      </ul>
+      <div class="page-num">5</div>
+    </div>
+
+    <!-- ABOUT 1 -->
+    <div class="page-section bg-cream">
+      <span class="label">
+        <span class="lang-en">ABOUT</span>
+        <span class="lang-fr" hidden="">À PROPOS</span>
+      </span>
+      <h2 class="chapter-title" style="font-size: 2.5rem">The Local Seeds Coalition</h2>
+      <p>
+        <span class="lang-en">The Local Seeds Coalition is a growing network of seed keepers, educators, farmers, seed libraries,
+          nonprofits, and regional seed companies working to strengthen local and regional seed systems.</span>
+        <span class="lang-fr" hidden="">La Local Seeds Coalition est un réseau croissant de gardiens de semences, d'éducateurs, d'agriculteurs, de
+          bibliothèques de semences, d'organisations à but non lucratif et d'entreprises régionales de semences, qui
+          œuvrent pour renforcer les systèmes semenciers locaux et régionaux.</span>
+      </p>
+      <p>
+        <span class="lang-en">Across regions, communities are facing shared pressures: climate instability, supply-chain disruptions, and
+          the loss of locally adapted crop diversity. Seeds sit at the center of these challenges. They carry the
+          genetic memory of place and shape how food systems respond to change, yet their role often goes unseen.</span>
+        <span class="lang-fr" hidden="">Dans toutes les régions, les communautés font face à des pressions communes : instabilité climatique,
+          perturbations des chaînes d'approvisionnement et perte de la diversité cultivée adaptée localement. Les
+          semences sont au cœur de ces défis. Elles portent la mémoire génétique d'un lieu et façonnent la réponse des
+          systèmes alimentaires au changement, mais leur rôle reste souvent invisible.</span>
+      </p>
+      <div class="divider-line"></div>
+      <p style="font-size: 0.9rem; font-style: italic; text-align: center">
+        <span class="lang-en">Fiscally sponsored by IFOAM North America, a nonprofit organization.</span>
+        <span class="lang-fr" hidden="">Soutenu fiscalement par IFOAM North America, une organisation à but non lucratif.</span>
+      </p>
+      <div class="page-num">6</div>
+    </div>
+
+    <!-- ABOUT 2 -->
+    <div class="page-section bg-white">
+      <span class="label">
+        <span class="lang-en">ABOUT</span>
+        <span class="lang-fr" hidden="">À PROPOS</span>
+      </span>
+      <h2 class="chapter-title" style="font-size: 2.5rem">Vergers du Monde</h2>
+      <p class="pull-quote" style="font-size: 1.6rem; margin-bottom: 3rem">
+        <span class="lang-en">"Welcome to the community where knowledge from here and elsewhere circulates, to adapt together to climate
+          change."</span>
+        <span class="lang-fr" hidden="">"Bienvenue dans la communauté où les savoirs d'ici et d'ailleurs circulent, pour s'adapter ensemble au
+          changement climatique."</span>
+      </p>
+      <p>
+        <span class="lang-en">Vergers du Monde’s objective is to promote ecological knowledge among farmers around the world. Interactions
+          between local farmers and those in exile, including farm visits and technical workshops, serve as significant
+          opportunities for knowledge exchange.</span>
+        <span class="lang-fr" hidden="">L'objectif de Vergers du Monde est de promouvoir les connaissances écologiques parmi les agriculteurs du
+          monde entier. Les échanges entre agriculteurs locaux et ceux en exil, notamment les visites de fermes et les
+          ateliers techniques, constituent d'importantes opportunités de partage des savoirs.</span>
+      </p>
+      <div class="page-num">7</div>
+    </div>
+
+    <!-- CHAPTER 01 -->
+    <div class="page-section bg-cream">
+      <div class="chapter-num">01.</div>
+      <h2 class="chapter-title">
+        <span class="lang-en">HUMAN<br>connection</span>
+        <span class="lang-fr" hidden="">CONNEXION<br>humaine</span>
+      </h2>
+      <svg class="svg-icon" viewBox="0 0 200 150" style="width: 200px; height: 150px; opacity: 0.6">
+        <!-- Tree Roots Graphic -->
+        <path d="M100,20 L100,80" stroke="#6b8a57" stroke-width="2"></path>
+        <path d="M100,40 Q80,30 70,50" stroke="#6b8a57" stroke-width="1" fill="none"></path>
+        <path d="M100,50 Q120,40 130,60" stroke="#6b8a57" stroke-width="1" fill="none"></path>
+        <!-- Ground line -->
+        <line x1="20" y1="80" x2="180" y2="80" stroke="#1c1610" stroke-width="0.5"></line>
+        <!-- Roots -->
+        <path d="M100,80 Q90,110 60,130" stroke="#6b8a57" stroke-width="1" fill="none"></path>
+        <path d="M100,80 Q110,110 140,130" stroke="#6b8a57" stroke-width="1" fill="none"></path>
+        <path d="M100,80 L100,140" stroke="#6b8a57" stroke-width="1"></path>
+      </svg>
+    </div>
+
+    <!-- TESTIMONY 01 -->
+    <div class="page-section bg-white">
+      <div class="photo-spread">
+        <div class="photo-col">
+          <div class="accent-box accent-top-right"></div>
+          <div class="photo-frame">
+            <img src="https://sspark.genspark.ai/cfimages?u1=st%2B23%2Bddasfugv1436xcT0DtWTbitoSrLII2MRnYrKqizl1m1yGxAJtmeggXRY1UM%2B6kiqDDy2v3bHAF8QkXkYYOlJNVONyKD5SsGrkqaobfDg%3D%3D&amp;u2=8tOGedHsQkN3K879&amp;width=1024" alt="Dandelion against sun" data-height-listener-added="true">
+          </div>
+        </div>
+        <div class="text-col">
+          <p class="testimony-text">
+            <span class="lang-en">"I would encourage all of us in the seed world to promote the fun factor of seeds as much as the
+              practical and wonderful community resilience factor. It's so rare in this modern culture that we get
+              together and do tasks with people."</span>
+            <span class="lang-fr" hidden="">"J'encouragerais chacun d'entre nous dans le monde des semences à promouvoir le côté ludique des semences
+              autant que leur aspect pratique et leur merveilleuse capacité à renforcer la résilience communautaire. Il
+              est si rare, dans notre culture moderne, que nous nous réunissions pour accomplir des tâches
+              ensemble."</span>
+          </p>
+          <div class="attribution">
+            ANN BRIGIT WATERS
+            <span>Mendocino County, California, USA</span>
+            <span>Vice President of Little Lake Grange</span>
+          </div>
+        </div>
+      </div>
+      <div class="page-num">8</div>
+    </div>
+
+    <!-- TESTIMONY 02 -->
+    <div class="page-section bg-cream">
+      <div class="photo-spread">
+        <div class="text-col">
+          <p class="testimony-text">
+            <span class="lang-en">"When we have our annual seed swap, we just have a really good time. There's a joy in meeting the same
+              people year after year, and watching the seeds evolve, and watching people's skills evolve."</span>
+            <span class="lang-fr" hidden="">"Lors de notre échange annuel de semences, on passe vraiment de bons moments. Il y a une joie à retrouver
+              les mêmes personnes d'année en année, à voir les semences évoluer, et les compétences des gens se
+              développer."</span>
+          </p>
+        </div>
+        <div class="photo-col">
+          <div class="accent-box accent-bottom-left"></div>
+          <div class="photo-frame">
+            <img src="https://sspark.genspark.ai/cfimages?u1=Fmi0tuisQ6LMP9Qj7DwEkwufjJO8n0DFNMke2fPqVLSxO8nMFySRZG2tPD%2BFu%2FZyLlX3arvZNS5I%2FZwpJtvEdF2gEGuejABTAMMTZqRD2N3y3Uu3tC%2FEt4iP4ZV3DKBHe2F%2BmjxCSil3xp7H6ShUSI282zCagSL0Df1ANA%3D%3D&amp;u2=QEICOTe3bXOk7a56&amp;width=1024" alt="Hands holding soil and seeds" data-height-listener-added="true">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHAPTER 02 -->
+    <div class="page-section bg-white">
+      <div class="chapter-num">02.</div>
+      <h2 class="chapter-title">
+        <span class="lang-en">SHARING<br>seeds</span>
+        <span class="lang-fr" hidden="">PARTAGE<br>des semences</span>
+      </h2>
+      <svg class="svg-icon" viewBox="0 0 200 150" style="width: 200px; height: 150px; opacity: 0.6">
+        <path d="M100,20 L100,80" stroke="#6b8a57" stroke-width="2"></path>
+        <path d="M100,40 Q80,30 70,50" stroke="#6b8a57" stroke-width="1" fill="none"></path>
+        <path d="M100,50 Q120,40 130,60" stroke="#6b8a57" stroke-width="1" fill="none"></path>
+        <line x1="20" y1="80" x2="180" y2="80" stroke="#1c1610" stroke-width="0.5"></line>
+        <path d="M100,80 Q90,110 60,130" stroke="#6b8a57" stroke-width="1" fill="none"></path>
+        <path d="M100,80 Q110,110 140,130" stroke="#6b8a57" stroke-width="1" fill="none"></path>
+      </svg>
+      <div class="page-num">11</div>
+    </div>
+
+    <!-- MAP PAGE -->
+    <div class="page-section bg-cream" style="overflow: hidden">
+      <!-- Watermark map SVG -->
+      <svg viewBox="0 0 800 400" style="position: absolute; width: 120%; opacity: 0.05; top: 20%; left: -10%; z-index: 0">
+        <path d="M50,150 Q100,100 150,150 T250,150 T350,150 T450,150 T550,150 T650,150 T750,150" stroke="#000" fill="none"></path>
+        <!-- Simplified continent outlines for artistic effect -->
+        <path d="M100,100 Q150,50 200,100 T300,100 T400,100" stroke="#000" fill="none" stroke-dasharray="5,5"></path>
+      </svg>
+
+      <div class="photo-spread">
+        <div class="photo-col">
+          <div class="photo-frame">
+            <img src="https://sspark.genspark.ai/cfimages?u1=0b%2BGiarlK14OFuRvgUhLW%2B3SR6h4kbLTLZBKneGs%2BaAzc%2FdFQ0YqdmkH1zQ3gwGAL0xaSQAD5wzO%2BGToRwWwjQ7qLktAzf4zsDv9dFjq4A%3D%3D&amp;u2=5a%2F0UMrlvZQxUZe2&amp;width=1024" alt="Sharing seeds" data-height-listener-added="true">
+          </div>
+        </div>
+        <div class="text-col" style="z-index: 1">
+          <p>
+            <span class="lang-en">"We see our network as our greatest strength as an organization, bringing together everyone involved in
+              promoting food security across the tropics.</span>
+            <span class="lang-fr" hidden="">"Nous considérons notre réseau comme notre plus grande force en tant qu'organisation, en réunissant tous
+              ceux qui contribuent à la sécurité alimentaire dans les tropiques.</span>
+          </p>
+          <p style="color: var(--sage); font-style: italic">
+            <span class="lang-en">We're trying to connect people so that resources can be shared."</span>
+            <span class="lang-fr" hidden="">Nous essayons de connecter les gens pour que les ressources puissent être partagées."</span>
+          </p>
+          <div class="attribution">John Wayu, Uganda</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUOTE PAGE -->
+    <div class="page-section bg-white">
+      <p class="pull-quote">
+        <span class="lang-en">"In our community, seed sharing is free."</span>
+        <span class="lang-fr" hidden=""></span>
+      </p>
+    </div>
+  
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body></html>
